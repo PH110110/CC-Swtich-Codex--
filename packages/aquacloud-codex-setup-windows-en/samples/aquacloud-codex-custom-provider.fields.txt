@@ -1,0 +1,7 @@
+Provider name: AquaCloud
+CC Switch app group: Codex
+Provider type: Custom Configuration
+API format: OpenAI-compatible
+Base URL: https://apibeta.aquacloud.io/v1
+API key: YOUR_AQUACLOUD_API_KEY
+Model: Managed by CC Switch/Codex

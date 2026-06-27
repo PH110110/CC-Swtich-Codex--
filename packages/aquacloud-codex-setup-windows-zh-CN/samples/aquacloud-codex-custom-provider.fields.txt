@@ -1,0 +1,7 @@
+供应商名称：AquaCloud
+CC Switch 应用分组：Codex
+供应商类型：自定义配置
+API 格式：OpenAI 兼容
+Base URL：https://apibeta.aquacloud.io/v1
+API key：YOUR_AQUACLOUD_API_KEY
+模型：由 CC Switch/Codex 管理
