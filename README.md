@@ -8,8 +8,8 @@ Clean Windows setup packages for importing AquaCloud as a disabled Codex supplie
 
 Use the ZIP package that matches your preferred language:
 
-- English: `releases/aquacloud-codex-setup-windows-en-v1.0.0.zip`
-- 中文：`releases/aquacloud-codex-setup-windows-zh-CN-v1.0.0.zip`
+- English: [Download latest EN package](https://github.com/PH110110/CC-Swtich-Codex--/releases/latest/download/aquacloud-codex-setup-windows-en-v1.0.0.zip)
+- 中文：[下载最新版中文包](https://github.com/PH110110/CC-Swtich-Codex--/releases/latest/download/aquacloud-codex-setup-windows-zh-CN-v1.0.0.zip)
 
 Each ZIP contains a local setup UI, a default `.cmd` launcher, and a fallback `.bat` launcher.
 
@@ -59,8 +59,8 @@ If `AquaCloud-Codex-Setup.cmd` does nothing on a Windows computer, try `AquaClou
 
 按语言选择对应 ZIP：
 
-- 英文版：`releases/aquacloud-codex-setup-windows-en-v1.0.0.zip`
-- 中文版：`releases/aquacloud-codex-setup-windows-zh-CN-v1.0.0.zip`
+- 英文版：[Download latest EN package](https://github.com/PH110110/CC-Swtich-Codex--/releases/latest/download/aquacloud-codex-setup-windows-en-v1.0.0.zip)
+- 中文版：[下载最新版中文包](https://github.com/PH110110/CC-Swtich-Codex--/releases/latest/download/aquacloud-codex-setup-windows-zh-CN-v1.0.0.zip)
 
 每个 ZIP 都包含本地设置界面、默认 `.cmd` 启动器和备用 `.bat` 启动器。
 
